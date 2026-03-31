@@ -1,0 +1,276 @@
+[2026-03-25 10:04:38] [INFO] [::1] [Bashir(#109)] Logbestand gewist door admin
+[2026-03-25 10:04:44] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:04:44] [DEBUG] [::1] [anonymous] Modal Survey API - Fetching users from: https://localhost/Talent-diggers/wp-json/modalsurvey/v1/allusers/1000
+[2026-03-25 10:04:46] [DEBUG] [::1] [anonymous] Modal Survey API - Status: 401
+[2026-03-25 10:04:46] [WARNING] [::1] [anonymous] Modal Survey API returned status 401: {"code":"rest_forbidden","message":"Sorry, you are not allowed to do that.","data":{"status":401}}
+[2026-03-25 10:04:46] [WARNING] [::1] [anonymous] Modal Survey API niet beschikbaar, fallback naar database
+[2026-03-25 10:04:48] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:18:06] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:18:06] [ERROR] [::1] [anonymous] Modal Survey API Key niet geconfigureerd in config.php
+[2026-03-25 10:18:06] [WARNING] [::1] [anonymous] Modal Survey API niet beschikbaar, fallback naar database
+[2026-03-25 10:18:08] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:29:08] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:29:08] [ERROR] [::1] [anonymous] OAuth Client ID of Secret niet geconfigureerd in config.php
+[2026-03-25 10:29:08] [WARNING] [::1] [anonymous] Modal Survey API niet beschikbaar, fallback naar database
+[2026-03-25 10:29:09] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:30:40] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:30:41] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:31:26] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:31:27] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:37:07] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 10:37:08] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 11:45:43] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 11:45:44] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:12:07] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:12:08] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:12:30] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:12:31] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:15:20] [WARNING] [::1] [anonymous] API request met ongeldige API key | {"ip":"::1"}
+[2026-03-25 12:15:20] [WARNING] [::1] [anonymous] API request met ongeldige API key | {"ip":"::1"}
+[2026-03-25 12:16:20] [WARNING] [::1] [anonymous] API request met ongeldige API key | {"ip":"::1"}
+[2026-03-25 12:16:20] [WARNING] [::1] [anonymous] API request met ongeldige API key | {"ip":"::1"}
+[2026-03-25 12:19:11] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:19:12] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 12:20:29] [INFO] [::1] [anonymous] API Login poging | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 12:20:29] [DEBUG] [::1] [anonymous] Plug&Pay email check | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 12:20:30] [INFO] [::1] [anonymous] Plug&Pay email gevonden | {"email":"angelique.energieu@gmail.com","order_id":16105943}
+[2026-03-25 12:23:11] [INFO] [::1] [anonymous] API Login poging | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 12:23:11] [DEBUG] [::1] [anonymous] Plug&Pay email check | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 12:23:12] [INFO] [::1] [anonymous] Plug&Pay email gevonden | {"email":"angelique.energieu@gmail.com","order_id":16105943}
+[2026-03-25 12:40:56] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:40:56] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:42:18] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:42:18] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:42:20] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:42:20] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:47:58] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:47:58] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:48:16] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 12:48:16] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 13:07:24] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 13:07:24] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 14:15:24] [INFO] [::1] [Bashir(#109)] Gebruiker uitgelogd
+[2026-03-25 14:15:34] [DEBUG] [::1] [Bashir(#109)] Cookie gezet | {"email":"bashir@flexsoftware.nl","secure":true}
+[2026-03-25 14:15:39] [DEBUG] [::1] [Bashir(#109)] Cookie gezet | {"email":"bashir@flexsoftware.nl","secure":true}
+[2026-03-25 14:15:51] [INFO] [::1] [Bashir(#109)] Gebruiker uitgelogd
+[2026-03-25 15:03:01] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:03:01] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:08:45] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"basis","productId":"360439"}
+[2026-03-25 15:08:45] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_id":"360439"}
+[2026-03-25 15:08:47] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-25 15:08:47] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16286482}
+[2026-03-25 15:08:47] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"basis"}
+[2026-03-25 15:25:24] [INFO] [::1] [anonymous] API Login poging | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 15:25:25] [INFO] [::1] [anonymous] API Login succesvol | {"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-25 15:25:44] [INFO] [::1] [anonymous] API Login poging | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 15:25:44] [DEBUG] [::1] [anonymous] Plug&Pay email check | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 15:25:45] [INFO] [::1] [anonymous] Plug&Pay email gevonden | {"email":"angelique.energieu@gmail.com","order_id":16105943}
+[2026-03-25 15:26:29] [INFO] [::1] [anonymous] API Refresh aangevraagd | {"email":"angelique.energieu@gmail.com"}
+[2026-03-25 15:26:57] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:26:57] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:27:12] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:27:12] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:54:45] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 15:54:45] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:01:51] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:01:51] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:01:54] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:01:54] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:04:22] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:04:22] [WARNING] [::1] [anonymous] API request zonder API key | {"ip":"::1"}
+[2026-03-25 16:30:37] [WARNING] [::1] [Bashir(#109)] Plugin gedeactiveerd
+[2026-03-25 16:30:57] [INFO] [::1] [Bashir(#109)] Plugin geactiveerd | {"version":"4.2"}
+[2026-03-25 17:14:12] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe","productId":"360440"}
+[2026-03-25 17:14:12] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_id":"360440"}
+[2026-03-25 17:14:13] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":422,"email":"bashir@flexsoftware.nl"}
+[2026-03-25 17:14:13] [ERROR] [::1] [anonymous] Plug&Pay API fout | {"http_code":422,"email":"bashir@flexsoftware.nl","error":"The selected product is invalid."}
+[2026-03-25 17:14:13] [ERROR] [::1] [anonymous] API Register TD fout: The selected product is invalid.
+[2026-03-25 17:14:32] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"ttataaew@info.com","productType":"basis","productId":"360439"}
+[2026-03-25 17:14:32] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"ttataaew@info.com","name":"testtttt ssasdsadada","product_id":"360439"}
+[2026-03-25 17:14:34] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"ttataaew@info.com"}
+[2026-03-25 17:14:34] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"ttataaew@info.com","order_id":16287616}
+[2026-03-25 17:14:34] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"ttataaew@info.com","productType":"basis"}
+[2026-03-25 17:30:08] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"test-final@gmail.com","productType":"luxe","productId":"360440"}
+[2026-03-25 17:30:08] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"test-final@gmail.com","name":"test-final test-final","product_id":"360440"}
+[2026-03-25 17:30:08] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":422,"email":"test-final@gmail.com"}
+[2026-03-25 17:30:08] [ERROR] [::1] [anonymous] Plug&Pay API fout | {"http_code":422,"email":"test-final@gmail.com","error":"The selected product is invalid."}
+[2026-03-25 17:30:08] [ERROR] [::1] [anonymous] API Register TD fout: The selected product is invalid.
+[2026-03-25 17:30:38] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"test-final@gmail.com","productType":"basis","productId":"360439"}
+[2026-03-25 17:30:38] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"test-final@gmail.com","name":"test-final test-final","product_id":"360439"}
+[2026-03-25 17:30:40] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"test-final@gmail.com"}
+[2026-03-25 17:30:40] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"test-final@gmail.com","order_id":16287756}
+[2026-03-25 17:30:40] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"test-final@gmail.com","productType":"basis"}
+[2026-03-26 10:36:46] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"tsaassaas@gmail.com","productType":"luxe","productId":"360440"}
+[2026-03-26 10:36:46] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"tsaassaas@gmail.com","name":"testtttt esesee","product_id":"360440"}
+[2026-03-26 10:36:48] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":422,"email":"tsaassaas@gmail.com"}
+[2026-03-26 10:36:48] [ERROR] [::1] [anonymous] Plug&Pay API fout | {"http_code":422,"email":"tsaassaas@gmail.com","error":"The selected product is invalid."}
+[2026-03-26 10:36:48] [ERROR] [::1] [anonymous] API Register TD fout: The selected product is invalid.
+[2026-03-26 10:43:52] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"luxe@test.com","productType":"luxe","productId":"360440"}
+[2026-03-26 10:43:52] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"luxe@test.com","name":"test luxe","product_id":360439}
+[2026-03-26 10:43:53] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":422,"email":"luxe@test.com"}
+[2026-03-26 10:43:53] [ERROR] [::1] [anonymous] Plug&Pay API fout | {"http_code":422,"email":"luxe@test.com","error":"This is not a valid email address"}
+[2026-03-26 10:43:53] [ERROR] [::1] [anonymous] API Register TD fout: This is not a valid email address
+[2026-03-26 10:44:17] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"luxe20111@gmail.com","productType":"luxe","productId":"360440"}
+[2026-03-26 10:44:17] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"luxe20111@gmail.com","name":"test luxe","product_id":360439}
+[2026-03-26 10:44:19] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"luxe20111@gmail.com"}
+[2026-03-26 10:44:19] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"luxe20111@gmail.com","order_id":16296633}
+[2026-03-26 10:44:19] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"luxe20111@gmail.com","productType":"luxe"}
+[2026-03-26 10:44:44] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"upgrade","productId":"360441"}
+[2026-03-26 10:44:44] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 10:44:46] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 10:44:46] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296638}
+[2026-03-26 10:44:46] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"upgrade"}
+[2026-03-26 10:45:23] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 10:45:23] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 10:45:25] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 10:45:25] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296642}
+[2026-03-26 10:45:25] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 10:50:38] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 10:50:38] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 10:50:40] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 10:50:40] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296686}
+[2026-03-26 10:50:40] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 11:08:36] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 11:08:36] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 11:08:38] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 11:08:38] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296839}
+[2026-03-26 11:08:38] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 11:11:03] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 11:11:03] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 11:11:05] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 11:11:05] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296863}
+[2026-03-26 11:11:05] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 11:22:48] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 11:22:48] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 11:22:51] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 11:22:51] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16296974}
+[2026-03-26 11:22:51] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 11:57:11] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 11:57:11] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 11:57:13] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 11:57:13] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16297268}
+[2026-03-26 11:57:13] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 11:58:50] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis","productId":"360439"}
+[2026-03-26 11:58:50] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"b.mallaali@student.alfa-college.nl","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 11:58:53] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"b.mallaali@student.alfa-college.nl"}
+[2026-03-26 11:58:53] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"b.mallaali@student.alfa-college.nl","order_id":16297284}
+[2026-03-26 11:58:53] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"b.mallaali@student.alfa-college.nl","productType":"basis"}
+[2026-03-26 12:09:51] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"basis","productId":"360439"}
+[2026-03-26 12:09:51] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 12:09:52] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-26 12:09:52] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16297378}
+[2026-03-26 12:09:52] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"basis"}
+[2026-03-26 12:11:01] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"basis","productId":"360439"}
+[2026-03-26 12:11:01] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 12:11:03] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-26 12:11:03] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16297387}
+[2026-03-26 12:11:03] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"basis"}
+[2026-03-26 12:13:13] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"basis","productId":"360439"}
+[2026-03-26 12:13:13] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 12:13:16] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-26 12:13:16] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16297406}
+[2026-03-26 12:13:16] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"basis"}
+[2026-03-26 12:15:43] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"basis","productId":"360439"}
+[2026-03-26 12:15:43] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 12:15:45] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-26 12:15:45] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16297424}
+[2026-03-26 12:15:45] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"basis"}
+[2026-03-26 12:20:45] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"luxe","productId":"360440"}
+[2026-03-26 12:20:45] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"Bashir Malla Ali","product_id":360439}
+[2026-03-26 12:20:47] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-26 12:20:47] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16297466}
+[2026-03-26 12:20:47] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"luxe"}
+[2026-03-26 13:57:17] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"meijer.carmen@gmail.com","productType":"luxe","productId":"360440"}
+[2026-03-26 13:57:17] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"meijer.carmen@gmail.com","name":"Carmen Meijer","product_id":360439}
+[2026-03-26 13:57:19] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"meijer.carmen@gmail.com"}
+[2026-03-26 13:57:19] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"meijer.carmen@gmail.com","order_id":16298204}
+[2026-03-26 13:57:19] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"meijer.carmen@gmail.com","productType":"luxe"}
+[2026-03-26 14:09:48] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"meijer.carmen@gmail.com","productType":"luxe","productId":"360440"}
+[2026-03-26 14:09:48] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"meijer.carmen@gmail.com","name":"Carmen Meijer","product_id":360439}
+[2026-03-26 14:09:50] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"meijer.carmen@gmail.com"}
+[2026-03-26 14:09:50] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"meijer.carmen@gmail.com","order_id":16298292}
+[2026-03-26 14:09:50] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"meijer.carmen@gmail.com","productType":"luxe"}
+[2026-03-26 14:20:04] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"Carmen@flexsoftware.nl","productType":"luxe","productId":"360440"}
+[2026-03-26 14:20:04] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"Carmen@flexsoftware.nl","name":"Carmen Meijer","product_id":360439}
+[2026-03-26 14:20:06] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"Carmen@flexsoftware.nl"}
+[2026-03-26 14:20:06] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"Carmen@flexsoftware.nl","order_id":16298361}
+[2026-03-26 14:20:06] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"Carmen@flexsoftware.nl","productType":"luxe"}
+[2026-03-26 14:34:43] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"upgrade","productId":"360441"}
+[2026-03-26 14:34:43] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_id":"360441"}
+[2026-03-26 14:34:44] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":422,"email":"bashir@flexsoftware.nl"}
+[2026-03-26 14:34:44] [ERROR] [::1] [anonymous] Plug&Pay API fout | {"http_code":422,"email":"bashir@flexsoftware.nl","error":"The selected product is invalid."}
+[2026-03-26 14:34:44] [ERROR] [::1] [anonymous] API Register TD fout: The selected product is invalid.
+[2026-03-26 14:40:54] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"upgrade","productId":"360441"}
+[2026-03-26 14:40:54] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360441
+[2026-03-26 14:41:03] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe","productId":"360440"}
+[2026-03-26 14:41:03] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360440
+[2026-03-26 14:41:11] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"basis","productId":"360439"}
+[2026-03-26 14:41:11] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360439
+[2026-03-26 14:41:47] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe","productId":"360440"}
+[2026-03-26 14:41:47] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360440
+[2026-03-26 14:44:01] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"upgrade","productId":"360441"}
+[2026-03-26 14:44:01] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360441
+[2026-03-26 14:44:20] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"upgrade","productId":"360441"}
+[2026-03-26 14:44:20] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360441
+[2026-03-26 14:44:26] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe","productId":"360440"}
+[2026-03-26 14:44:26] [ERROR] [::1] [anonymous] API Register fout: Ongeldig product type: 360440
+[2026-03-26 14:50:45] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe","productId":"364812"}
+[2026-03-26 14:50:45] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_id":360439}
+[2026-03-26 14:50:47] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-26 14:50:47] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16298577}
+[2026-03-26 14:50:47] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-26 14:50:59] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"upgrade","productId":"364813"}
+[2026-03-26 14:50:59] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_id":360439}
+[2026-03-26 14:51:01] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-26 14:51:01] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16298578}
+[2026-03-26 14:51:01] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"upgrade"}
+[2026-03-26 16:49:15] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher9449@gmail.com","productType":"upgrade"}
+[2026-03-26 16:49:15] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher9449@gmail.com","name":"Bashir Malla Ali","product_type":"upgrade","product_id":364813}
+[2026-03-26 16:49:16] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher9449@gmail.com"}
+[2026-03-26 16:49:16] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher9449@gmail.com","order_id":16299448}
+[2026-03-26 16:49:16] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher9449@gmail.com","productType":"upgrade"}
+[2026-03-26 16:50:48] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher9449@gmail.com","productType":"luxe"}
+[2026-03-26 16:50:48] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher9449@gmail.com","name":"Bashir Malla Ali","product_type":"luxe","product_id":364812}
+[2026-03-26 16:50:50] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher9449@gmail.com"}
+[2026-03-26 16:50:50] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher9449@gmail.com","order_id":16299463}
+[2026-03-26 16:50:50] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher9449@gmail.com","productType":"luxe"}
+[2026-03-27 11:49:54] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 11:49:54] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 11:49:56] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-27 11:49:56] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16310150}
+[2026-03-27 11:49:56] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 12:53:58] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"basher.9449@outlook.com","productType":"luxe"}
+[2026-03-27 12:53:58] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"basher.9449@outlook.com","name":"bashir Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 12:53:59] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"basher.9449@outlook.com"}
+[2026-03-27 12:53:59] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"basher.9449@outlook.com","order_id":16310669}
+[2026-03-27 12:53:59] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"basher.9449@outlook.com","productType":"luxe"}
+[2026-03-27 14:21:33] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:21:33] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 14:21:36] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-27 14:21:36] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16311312}
+[2026-03-27 14:21:36] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:42:59] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:42:59] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 14:43:01] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-27 14:43:01] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16311460}
+[2026-03-27 14:43:01] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:44:16] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"tstastast@gmail.com","productType":"luxe"}
+[2026-03-27 14:44:16] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"tstastast@gmail.com","name":"test444 testatst","product_type":"luxe","product_id":364812}
+[2026-03-27 14:44:17] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"tstastast@gmail.com"}
+[2026-03-27 14:44:17] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"tstastast@gmail.com","order_id":16311471}
+[2026-03-27 14:44:17] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"tstastast@gmail.com","productType":"luxe"}
+[2026-03-27 14:56:37] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"test444@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:56:37] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"test444@flexsoftware.nl","name":"test444 Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 14:56:39] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"test444@flexsoftware.nl"}
+[2026-03-27 14:56:39] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"test444@flexsoftware.nl","order_id":16311566}
+[2026-03-27 14:56:39] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"test444@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:56:52] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 14:56:52] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_type":"luxe","product_id":364812}
+[2026-03-27 14:56:54] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-27 14:56:54] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16311569}
+[2026-03-27 14:56:54] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"luxe"}
+[2026-03-27 15:48:43] [INFO] [::1] [anonymous] API Register/Koop poging | {"email":"bashir@flexsoftware.nl","productType":"basis"}
+[2026-03-27 15:48:43] [INFO] [::1] [anonymous] Plug&Pay account aanmaken gestart | {"email":"bashir@flexsoftware.nl","name":"bashir Ali","product_type":"basis","product_id":360439}
+[2026-03-27 15:48:44] [DEBUG] [::1] [anonymous] Plug&Pay API response | {"http_code":201,"email":"bashir@flexsoftware.nl"}
+[2026-03-27 15:48:44] [INFO] [::1] [anonymous] Plug&Pay account aangemaakt | {"email":"bashir@flexsoftware.nl","order_id":16311974}
+[2026-03-27 15:48:44] [INFO] [::1] [anonymous] API Register/Koop succesvol | {"email":"bashir@flexsoftware.nl","productType":"basis"}
